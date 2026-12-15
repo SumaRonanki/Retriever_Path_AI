@@ -1,0 +1,15 @@
+[
+  {
+    "faq_id": "rih_appointment_steps",
+    "service_id": "retriever_integrated_health",
+    "resource_id": "rih_appointments",
+    "questions": [
+      "How do I make an RIH appointment?",
+      "How do I book a health appointment at RIH?"
+    ],
+    "steps": [
+      "Call Retriever Integrated Health at 410-455-2542 or go to its office at the Center for Well-Being to request an appointment.",
+      "Before your first appointment, log in to your student health portal approximately 30 minutes early to complete forms."
+    ]
+  }
+]

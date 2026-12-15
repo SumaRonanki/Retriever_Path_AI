@@ -1,0 +1,17 @@
+# Demo questions to pre-answer before class (one per line; lines starting with # are ignored).
+# Run:  python scripts/warm_cache.py
+# Then typing the SAME words in the app (capitals and punctuation don't matter) answers instantly.
+How do I apply for UMBC housing?
+How do I register for classes at UMBC?
+How do I pay my UMBC tuition bill?
+How do I get a campus job at UMBC?
+Where are the UMBC Transit routes?
+How can an F-1 student apply for an SSN?
+How do I make an appointment at Retriever Integrated Health?
+My dorm heater isn't working. How do I get it fixed?
+How do I replace a lost Retriever Card?
+How do I get a parking permit at UMBC?
+Where can I print on campus?
+How do I book a study room in the library?
+How do I change my major at UMBC?
+Explain linear regression simply.
