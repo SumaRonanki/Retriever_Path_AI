@@ -1,4 +1,4 @@
-# RetrieverPath AI — Ask Anything (Open-ended Hybrid RAG)
+# RetrieverPath AI - Ask Anything (Open-ended Hybrid RAG)
 
 **Unofficial UMBC student prototype.** This release removes the seven-topic limitation by using a general-purpose Gemini model and (when enabled) Google Search grounding for **current, official UMBC information**. The 20 locally bundled source-backed summaries are only an offline fallback and examples, **not a limit on what can be asked**.
 
