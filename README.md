@@ -2,7 +2,7 @@
 
 **Unofficial UMBC student prototype.** This release removes the seven-topic limitation by using a general-purpose Gemini model and (when enabled) Google Search grounding for **current, official UMBC information**. The 20 locally bundled source-backed summaries are only an offline fallback and examples, **not a limit on what can be asked**.
 
-## Best-quality answers (December 9 update)
+## Best-quality answers 
 
 - **One model**: everything runs on `gemini-3.8-flash` (answers, live search, helper jobs, grading). Optional
   backups can be listed in `LLM_FALLBACK_MODELS`.
@@ -19,7 +19,7 @@
 More quality means more API calls per question (about 3 small fast-model calls + 1 big-model call). For a
 public link, keep `DAILY_QUESTION_LIMIT` set (see DEPLOY.md) and a budget alert in Google Cloud.
 
-## What's new (December 2026 upgrades)
+## What's new 
 
 - **Smart search**: besides keyword search, the bot now searches by *meaning* with Gemini embeddings,
   so "dorm heater broken" finds the "residence hall work order" page. Build it once with
@@ -32,7 +32,7 @@ public link, keep `DAILY_QUESTION_LIMIT` set (see DEPLOY.md) and a budget alert 
 - **Faster feel**: general answers stream in word by word; UMBC answers show what the bot is doing
   ("Searching saved UMBC pages…"). Gemini's suggested follow-up question appears as a button.
 - **Cleaner sidebar**: the RAG comparison modes moved into *Developer options*.
-- **👍/👎 feedback and an unanswered-questions log**: run `scripts\report_logs.py` to see what to fix next.
+- **feedback and an unanswered-questions log**: run `scripts\report_logs.py` to see what to fix next.
 - **Source dates**: each saved source shows when it was saved, with a warning if it's older than 120 days.
 - **Answer cache**: an identical repeat question is answered instantly without calling Gemini (7 days, or
   until the knowledge base changes). Set `CACHE_TTL_DAYS=0` in `.env` to turn it off.
